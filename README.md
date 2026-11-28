@@ -24,6 +24,8 @@ My projects live at **[GitLab @deadYokai](https://gitlab.com/deadYokai/)** and *
 
 ### ☕ Support me directly
 
+
+[![Donatello](https://img.shields.io/badge/Donatello-black?style=for-the-badge&logo=d)](https://donatello.to/deadyokai)
 [![Paypal](https://img.shields.io/badge/Paypal-black?style=for-the-badge&logo=paypal)](https://www.paypal.com/donate/?hosted_button_id=RLGYGXH4LZ8PC)
 [![Patreon](https://img.shields.io/badge/Patreon-black?style=for-the-badge&logo=patreon)](https://www.patreon.com/c/MyNameIsKitsune)
 [![Monobank](https://img.shields.io/badge/Monobank-black?style=for-the-badge)](https://send.monobank.ua/jar/9oVcUiHxPd)
