@@ -1,6 +1,8 @@
 <div align="center">
-
-<img src="https://yokai.digital/logo.svg" alt="yokai.digital" width="512">
+  
+<a href="https://yokai.digital">
+  <img src="https://yokai.digital/logo.svg" alt="yokai.digital" width="512">
+</a>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&color=FF6A00&pause=1000&center=true&vCenter=true&width=500&lines=Just+an+experiment+in+progress;Code.+Break.+Repeat.;Building+chaos+since+forever)](https://git.io/typing-svg)
 
